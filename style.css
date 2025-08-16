@@ -1,5 +1,5 @@
 body {
-    font-family:'Poppins', Arial, sans-serif;
+    font-family: 'Poppins', Arial, sans-serif;
     margin: 0;
     padding-top: 80px;
     background-color: #fffaf0;
@@ -8,18 +8,19 @@ body {
 }
 
 body.dark-mode {
-  background-color: #121212;
-  color: #ffffff;
+    background-color: #121212;
+    color: #ffffff;
 }
 
 body.dark-mode a {
-  color: #90caf9;
+    color: #90caf9;
 }
 
 body.dark-mode header,
 body.dark-mode nav {
-  background-color: #1e1e1e;
+    background-color: #1e1e1e;
 }
+
 /* Default light theme */
 :root {
     --bg-color: #fff;
@@ -44,21 +45,24 @@ header {
     color: white;
     text-align: center;
     position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
+    top: 0;
+    left: 0;
+    width: 100%;
 
-  z-index: 1000;
-  padding: 10px 20px;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     font-weight: 600;
     color: #ff914d;
     text-align: center;
 }
+
 nav a {
     color: white;
     margin: 0 15px;
@@ -81,21 +85,21 @@ nav a:hover {
 }
 
 .recipe-card {
-  background: white;
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .recipe-card:hover {
-  transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 .recipe-card img {
-  width: 100%;
-  height: auto;
+    width: 100%;
+    height: auto;
     object-fit: cover;
     display: block;
     border-radius: 10px;
@@ -166,21 +170,25 @@ nav a:hover {
 
 .recipe-details p {
     line-height: 1.6;
-}   
+}
+
 .recipe-details ul {
     list-style-type: none;
     padding: 0;
     margin-bottom: 10px;
 }
+
 .recipe-details ul li {
     background: #f9f9f9;
     margin: 5px 10px;
     padding: 10px;
     border-radius: 5px;
 }
+
 .recipe-ingredients {
     margin-bottom: 20px;
 }
+
 .recipe-ingredients h2 {
     color: #ff914d;
     margin-top: 20px;
@@ -190,6 +198,7 @@ nav a:hover {
     padding: 15px;
     border-radius: 5px;
 }
+
 .recipe-instructions h2 {
     color: #ff914d;
     margin-top: 20px;
@@ -198,12 +207,15 @@ nav a:hover {
 .recipe-instructions p {
     margin: 0;
 }
+
 .recipe-instructions ol {
     padding-left: 30px;
 }
+
 .recipe-instructions ol li {
     margin-bottom: 10px;
 }
+
 footer {
     background-color: #ff914d;
     color: white;
@@ -213,10 +225,12 @@ footer {
     bottom: 0;
     width: 100%;
 }
+
 footer p {
     margin: 0;
     font-size: 14px;
 }
+
 .search-bar {
     text-align: center;
     margin: 20px 0;
@@ -230,10 +244,12 @@ footer p {
     border: 1px solid #ccc;
     font-size: 1em;
 }
+
 .search-bar input:focus {
     border-color: #ff914d;
     outline: none;
 }
+
 .search-bar button {
     padding: 10px 15px;
     background-color: #ff914d;
@@ -244,22 +260,27 @@ footer p {
     font-size: 1em;
     margin-left: 10px;
 }
+
 .search-bar button:hover {
     background-color: #e67e22;
 }
+
 .search-bar button:focus {
     outline: none;
     box-shadow: 0 0 5px rgba(255, 145, 77, 0.5);
 }
+
 .search-bar button:active {
     background-color: #d35400;
 }
 
-button, .search-bar button {
+button,
+.search-bar button {
     font-family: 'Poppins', sans-serif;
     transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
-button:hover, .search-bar button:hover {
+button:hover,
+.search-bar button:hover {
     transform: scale(1.05);
 }
